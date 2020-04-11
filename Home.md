@@ -1,3 +1,3 @@
-Welcome to the HyperDbg!
+Welcome to the **HyperDbg**!
 
-HyperDbg, you can read about the Documentation at https://docs.hyperdbg.com and for the doxygen site, please visit https://doxygen.hyperdbg.com.
+You can read the Documentation at https://docs.hyperdbg.com and for the doxygen, please visit https://doxygen.hyperdbg.com.
