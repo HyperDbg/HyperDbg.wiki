@@ -1,0 +1,1 @@
+We don't use GitHub wiki for documentation.
