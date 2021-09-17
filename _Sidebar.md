@@ -1,2 +1,2 @@
-Please visit : https://docs.hyperdbg.com
-and https://doxygen.hyperdbg.com
+Please visit: https://docs.hyperdbg.org
+and https://doxygen.hyperdbg.org
