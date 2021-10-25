@@ -1,1 +1,1 @@
-We don't use GitHub wiki for documentation.
+We don't use GitHub wiki for the documentation.
